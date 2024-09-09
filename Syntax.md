@@ -9,3 +9,8 @@
 
 ## Printing variables:
  - PRINTVAR [variable name] (endl: new line)
+
+## IF statements:
+ - IF [variable name] [operator] [value]
+ - - [statements]
+ - END IF
